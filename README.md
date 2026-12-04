@@ -1,2 +1,2 @@
 # Sales Report
-This is a demo report with synthetic sales date
+This is a demo report containing synthetic sales data
